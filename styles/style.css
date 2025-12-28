@@ -390,3 +390,188 @@ img {
         font-size: 0.9rem;
     }
 }
+@media (max-width: 1199px) {
+    .section {
+        padding: 2.5rem 1rem;
+    }
+    
+    .header__title {
+        font-size: 2.2rem;
+    }
+    
+    .features-section__grid,
+    .products-section__grid {
+        gap: 1.25rem;
+    }
+}
+@media (max-width: 991px) {
+    .section {
+        padding: 2rem 1rem;
+    }
+    .section__title {
+        font-size: 1.75rem;
+    }
+    .header__title {
+        font-size: 2rem;
+    }
+     .features-section__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .products-section__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .collections-section__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .masonry-grid {
+        column-count: 2;
+    }
+     .nav-list {
+        gap: 1rem;
+    }
+    .nav-list__link {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.95rem;
+    }
+    /* Подарочная карточка */
+    .gift-card__features {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 767px) {
+    .section {
+        padding: 1.5rem 1rem;
+    }
+    
+    .section__title {
+        font-size: 1.5rem;
+    }
+    
+    .header__title {
+        font-size: 1.75rem;
+    }
+    
+    .header__banner {
+        height: 200px;
+        object-fit: cover;
+        margin: 1rem auto;
+    }
+    .nav-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    .nav-list__item {
+        width: 80%;
+        text-align: center;
+    }
+    
+    .nav-list__link {
+        display: block;
+        padding: 0.75rem;
+        background: #f5f5f5;
+        border-radius: 8px;
+        width: 100%;
+    }
+    
+    .nav-list__link:hover {
+        background: #2c5530;
+    }
+    
+    .gift-card__title {
+        font-size: 1.5rem;
+    }
+    
+    .feature-card,
+    .product-card,
+    .collection-card {
+        padding: 1.25rem;
+    }
+    
+    .product-card__image,
+    .collection-card__image {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .gift-card__image {
+        height: 200px;
+    }
+}
+
+@media (max-width: 575px) {
+    html {
+        font-size: 14px;
+    }
+    
+    .section__title {
+        font-size: 1.4rem;
+    }
+    
+    .header__title {
+        font-size: 1.6rem;
+    }
+    
+    .features-section__grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .products-section__grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .collections-section__grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .masonry-grid {
+        column-count: 1;
+    }
+    .masonry-item--short,
+    .masonry-item--tall,
+    .masonry-item--very-tall {
+        height: auto;
+        min-height: 120px;
+    }
+    
+    .nav-list__item {
+        width: 95%;
+    }
+    
+    .nav-list__link {
+        padding: 0.65rem;
+        font-size: 0.9rem;
+    }
+    
+    .nav-list__link,
+    .feature-card,
+    .product-card,
+    .button {
+        min-height: 44px;
+    }
+    
+    .feature-card__title,
+    .product-card__title {
+        text-align: center;
+    }
+}
+
+@media (max-width: 399px) {
+    html {
+        font-size: 13px;
+    }
+    .section {
+        padding: 1rem 0.75rem;
+    }
+    .feature-card,
+    .product-card,
+    .collection-card,
+    .masonry-item {
+        padding: 1rem;
+    }
+    
+    .nav-list__item {
+        width: 100%;
+    }
+}
