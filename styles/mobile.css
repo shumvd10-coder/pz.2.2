@@ -1,0 +1,129 @@
+@media (max-width: 1024px) {
+    .header__content {
+        padding: 0 15px;
+    }
+    
+    .nav__list {
+        gap: 15px;
+    }
+    
+    .features-section_grid,
+    .products-section__grid,
+    .collections-section__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 44px;
+        height: 44px;
+        background: transparent;
+        border: none;
+        padding: 12px 10px;
+        cursor: pointer;
+        z-index: 1001;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+    }
+    
+    .menu-toggle__line {
+        width: 100%;
+        height: 3px;
+        background: #333;
+        border-radius: 2px;
+        transition: all 0.3s ease;
+    }
+     .header__nav {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 300px;
+        height: 100vh;
+        background: white;
+        box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+        padding: 80px 30px 30px;
+        transition: right 0.4s ease;
+        z-index: 1000;
+        overflow-y: auto;
+    }
+    
+    .header__nav.active {
+        right: 0;
+    }
+    
+    .nav__list {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .nav__item {
+        width: 100%;
+    }
+    
+    .nav__link {
+        display: block;
+        width: 100%;
+        padding: 15px 0;
+        font-size: 18px;
+        border-bottom: 1px solid #eee;
+    }
+    
+    .nav-overlay {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.5);
+        z-index: 999;
+    }
+    
+    .nav-overlay.active {
+        display: block;
+    }
+
+    .features-section_grid,
+    .products-section__grid,
+    .collections-section__grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .gift-card {
+        flex-direction: column;
+    }
+    
+    
+    .scroll-top {
+        width: 52px;
+        height: 52px;
+        bottom: 20px;
+        right: 20px;
+        font-size: 22px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .header__nav {
+        width: 100%;
+    }
+    
+    .header__title {
+        font-size: 1.5rem;
+        padding: 0 10px;
+    }
+    
+    body {
+        font-size: 16px;
+    }
+    
+    .section {
+        padding: 30px 15px;
+    }
+}

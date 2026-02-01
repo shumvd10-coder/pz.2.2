@@ -4,7 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Рево-кофе</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/mobile.css" media="screen and (max-width: 1024px)">
 </head>
 
 <body class="page">
@@ -12,7 +14,12 @@
     <div class="header__content">
         <h1 class="header__title">Самый вкусный Рево-кофе</h1>
         <img src="assets/img/banner.png" alt="Баннер главной страницы">
-        <nav class="header__nav">
+       <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">
+            <span class="menu-toggle__line"></span>
+            <span class="menu-toggle__line"></span>
+            <span class="menu-toggle__line"></span>
+        </button>
+        <nav class="header__nav" id="mainNav">
          <ul class="nav__list">
             <li class="nav__item nav__item--active">
              <a class="nav__link" href="#">О нас</a>
@@ -156,5 +163,7 @@
             <p class="footer__text">Сложно сказать, почему явные признаки победы институционализации, превозмогая сложившуюся непростую экономическую ситуацию, преданы социально-демократической анафеме. Следует отметить, что повышение уровня гражданского сознания предопределяет высокую востребованность анализа существующих паттернов поведения.</p>
         </div>
     </footer>
+   <button class="scroll-top" id="scrollTop" aria-label="Наверх">↑</button> 
+   <script src="scripts/menu.js"></script>
 </body>
 </html>
